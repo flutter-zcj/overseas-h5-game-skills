@@ -7,7 +7,7 @@
 3.广告:局末end()调showAd():Playgama bridge.advertisement.showInterstitial + GameMonetize sdk.showBanner。
 4.Playgama:head加bridge v2 stable脚本+bridge.initialize().then(game_ready)+playgama-bridge-config.json({});封面800x800/1080x1920/1920x1080。v1被拒,必须v2.2+。
 5.GameMonetize:先建游戏拿GameId,head加SDK_OPTIONS{gameId}+api.gamemonetize.com/sdk.js;封面只jpg 512x384/512x512/512x340;PayPal已绑。验证:Verify Game完整看完SDK广告后Request activation才启用,点击后状态IN REVIEW/按钮Cancel review。
-6.Y8:媒体760x570/1280x720/1920x1080/1080x1920+16秒视频;工作室未批也可提交审核;PayPal满$100发发票developers@y8.com不用绑。
+6.Y8:媒体760x570/1280x720/1920x1080/1080x1920/760x570游戏卡+16:9≥1280x720且≥15秒视频(竖屏游戏从1080x1920截图/视频裁4:3、16:9,不加黑边);工作室未批(Requested)也可建游戏提交审核;游戏内只能接Y8 SDK(y8.min.js+appId/gameId,局末y8Sdk.showAd type next),要去掉Playgama/GameMonetize;新建游戏必须点Add New Game的turbo modal(直接开/games/new会302);上传iframe upload.y8.com/framed-s3常503要刷新重试,上传后别刷新父页马上提交draft build(fit_ratio 9:16);提审点Request Review→选Build→Submit;站点间歇upstream 503重试即可;PayPal满$100发发票developers@y8.com不用绑。
 7.itch.io:先验证邮箱,HTML类型,zip勾browser可玩,Public免费;PayPal在seller/payment-processors绑。
 8.Poki:无单独注册/无开发者账号时Google/magic link登录会报找不到邮箱;走developers.poki.com/guide/share的Submit your game表单:公司/团队/简介/引擎/可试玩链接(itch链接)+3张截图+why fit+guidelines,提交后审核通过才解锁后台。
 9.Kongregate:先提交Step1 Developer Application(游戏名/开发者/支持邮箱/简介/浏览器可玩/Freemium ads/AI声明/商店链接),无上传位,审核通过后后续步骤再上传游戏包。
@@ -26,3 +26,6 @@
 Playgama/Y8/Kongregate/GameMonetize/Poki审核结果未出;GameDistribution/GamePix/TapTap账号审核未过未上架;Playgama PayPal工单未回复。
 ## 状态2026-12-15晚
 Night Market Arena:itch已公开 https://chaojunzheng.itch.io/night-market-arena (英文版,PayPal已绑);Playgama审核中(Publishing);Y8审核中(Build002英文,In review);Kongregate开发者申请已提交审核;GameMonetize已送审IN REVIEW(id=97142,广告验证通过,PayPal已绑);Poki已通过Submit your game送审(页面Thank you,未解锁后台);GameDistribution/GamePix/TapTap海外等账号审核,未上架。
+
+## 状态2026-12-17
+Mountain Trail Tiles(英文名):Playgama Qualification(可玩链接 https://playgama.ai/play/7zpllduxwvvque,后台 id cmxr9abx3255nli0hfnb8g1ic);GameMonetize NEW(id=97660,Game ID m87cxcf8uj6rm2v2i11o1gqo395m6axy,已上传英文包/资料/封面,卡在Verify Game看广告——云主机 imasdk.googleapis.com 超时);Y8 In review(slug mountain_trail_tiles,App ID 6b23a02cff7611d0e3559401,Game ID 302403,Build 001英文包,已传6类媒体,2026-12-17提审)。
